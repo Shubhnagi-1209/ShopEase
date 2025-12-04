@@ -19,7 +19,7 @@ const LoginSignUp = () => {
 
   const login = async () => {
     let responseData;
-    await fetch('https://shopease-g13m.onrender.com/login', {
+    await fetch('http://localhost:4000/login', {
       method: "POST",
       headers: {
         Accept: "application/json",
@@ -41,7 +41,7 @@ const LoginSignUp = () => {
 
   const signup = async () => {
     let responseData;
-    await fetch('https://shopease-g13m.onrender.com/signup', {
+    await fetch('http://localhost:4000/signup', {
       method: "POST",
       headers: {
         Accept: "application/json",

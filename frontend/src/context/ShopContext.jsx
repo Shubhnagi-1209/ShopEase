@@ -17,7 +17,7 @@ const ShopContextProvider = (props) => {
     
     useEffect(()=>{
         if(localStorage.getItem('auth-token')){
-            fetch('https://shopease-g13m.onrender.com/getcart',{
+            fetch('http://localhost:4000/getcart',{
                 method: "POST",
                 headers: {
                 Accept: "application/form-data",
@@ -34,7 +34,7 @@ const ShopContextProvider = (props) => {
     const addToCart = (itemId) => {
         setCartItem((prev)=>({...prev,[itemId]:prev[itemId]+1}))
         if(localStorage.getItem('auth-token')){
-            fetch('https://shopease-g13m.onrender.com/addtocart',{
+            fetch('http://localhost:4000/addtocart',{
                 method: "POST",
                 headers: {
                   Accept: "application/form-data",
@@ -51,7 +51,7 @@ const ShopContextProvider = (props) => {
     const removeFromCart = (itemId) => {
         setCartItem((prev) =>({ ...prev, [itemId]: prev[itemId] - 1 }));
             if (localStorage.getItem('auth-token')) {
-                fetch('https://shopease-g13m.onrender.com/removefromcart', {
+                fetch('http://localhost:4000/removefromcart', {
                     method: "POST",
                     headers: {
                         Accept: "application/json",

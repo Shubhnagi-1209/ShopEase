@@ -11,7 +11,7 @@ dotenv.config();
 const PORT = process.env.PORT || 4000;
 const app = express();
 app.use(express.json());
-app.use(cors());
+app.use(cors('*'));
 
 // Database Connection
 mongoose.connect(process.env.MONGO_URL, {
@@ -60,7 +60,7 @@ app.post("/signup", async (req, res) => {
         const token = jwt.sign({ id: user.id }, process.env.JWT_SECRET);
         res.json({ success: true, token, });
     } catch (error) {
-        res.status(500).json({ success: false, error: error.message, });
+        res.status(500).json({ success: false, error: error.message});
     }
 });
 

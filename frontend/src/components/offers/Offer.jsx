@@ -11,6 +11,7 @@ const Offer = () => {
         <p>Only on Best Sellers.</p>
         <button>Check Now</button>
       </div>
+      
       <div className="offer-right">
         <img src={exclusive_image} alt="" />
       </div>

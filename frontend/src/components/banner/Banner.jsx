@@ -23,6 +23,7 @@ const Banner = () => {
                 <img src={arrow_icon} alt="" />
             </div>
         </div>
+        
         <div className="banner-right">
             <img src={hero_image} alt="" />
         </div>

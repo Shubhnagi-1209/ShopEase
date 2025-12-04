@@ -19,6 +19,7 @@ const ProductDisplay = (props) => {
             <img className='productdisplay-main-img' src={product.image} alt="" />
         </div>
       </div>
+      
       <div className="productdisplay-right">
         <h1>{product.name}</h1>
         <div className="productdisplay-right-prices">
