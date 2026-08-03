@@ -6,6 +6,7 @@ import ShopCategory from './pages/ShopCategory';
 import Product from './pages/Product';
 import Cart from './pages/Cart';
 import LoginSignUp from './pages/LoginSignUp';
+import Analytics from './pages/Analytics';
 import men_banner from './components/assests/images/banner_mens.png'
 import women_banner from './components/assests/images/banner_women.png'
 import kids_banner from './components/assests/images/banner_kids.png';
@@ -25,6 +26,7 @@ function App() {
           </Route>
           <Route path='/cart' element={<Cart/>}/>
           <Route path='/login' element={<LoginSignUp/>}/>
+          <Route path='/analytics' element={<Analytics/>}/>
         </Routes>
       </BrowserRouter>
     </div>

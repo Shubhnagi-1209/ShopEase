@@ -23,6 +23,7 @@ const Navbar = () => {
         <li onClick={()=>{setMenu("men")}}><Link style={{textDecoration:'none'}} to='/men'>Men</Link> {menu==="men"?<hr/>:<></>}</li>
         <li onClick={()=>{setMenu("women")}}><Link style={{textDecoration:'none'}} to='/women'>Women</Link> {menu==="women"?<hr/>:<></>}</li>
         <li onClick={()=>{setMenu("kids")}}><Link style={{textDecoration:'none'}} to='/kids'>Kids</Link> {menu==="kids"?<hr/>:<></>}</li>
+        <li onClick={()=>{setMenu("analytics")}}><Link style={{textDecoration:'none'}} to='/analytics'>Analytics</Link> {menu==="analytics"?<hr/>:<></>}</li>
       </ul>
 
       <div className="nav-login-cart">
